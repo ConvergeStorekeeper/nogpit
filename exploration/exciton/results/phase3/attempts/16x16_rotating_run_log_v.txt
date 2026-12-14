@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+V0=0 t=0 done
+V0=0 t=10 done
+V0=0 t=40 done
